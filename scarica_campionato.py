@@ -2295,6 +2295,50 @@ def main_giro():
     finally:
         lascia_lucchetto()
 
+# 19.12.2026 — blocco del sito della federazione: Chrome del NAS deve sembrare il Chrome
+# italiano su Windows del PC di casa (stesso IP, stessa lingua, stesso fuso, stesso viewport).
+def avvia_chrome(p):
+    """Apre Chromium con fingerprint coerente con un Chrome italiano su Windows.
+    Ritorna (browser, context, page)."""
+    browser = p.chromium.launch(
+        headless=False,
+        args=[
+            "--no-sandbox",
+            "--disable-dev-shm-usage",
+            "--disable-blink-features=AutomationControlled",
+            "--disable-features=IsolateOrigins,site-per-process",
+            "--lang=it-IT,it",
+        ],
+    )
+    context = browser.new_context(
+        user_agent=("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                    "AppleWebKit/537.36 (KHTML, like Gecko) "
+                    "Chrome/131.0.0.0 Safari/537.36"),
+        locale="it-IT",
+        timezone_id="Europe/Zurich",
+        viewport={"width": 1920, "height": 1080},
+        screen={"width": 1920, "height": 1080},
+        device_scale_factor=1,
+        extra_http_headers={
+            "Accept-Language": "it-IT,it;q=0.9,en;q=0.8",
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+            "Sec-Fetch-Site": "same-origin",
+            "Sec-Fetch-Mode": "navigate",
+            "Sec-Fetch-User": "?1",
+            "Sec-Fetch-Dest": "document",
+        },
+    )
+    page = context.new_page()
+    page.add_init_script("""
+        Object.defineProperty(navigator, 'webdriver', {get: () => undefined});
+        Object.defineProperty(navigator, 'languages', {get: () => ['it-IT','it','en']});
+        Object.defineProperty(navigator, 'plugins', {get: () => [1,2,3,4,5]});
+        window.chrome = window.chrome || { runtime: {} };
+    """)
+    Stealth().apply_stealth_sync(page)
+    return browser, context, page
+
+
 def esegui(sera):
     global CAT, SOLO
     prendi_da_github()
@@ -2319,16 +2363,7 @@ def esegui(sera):
             sys.exit(NIENTE_DA_FARE)
     with sync_playwright() as p:
         is_github = os.environ.get("GITHUB_ACTIONS") == "true"
-        # Forziamo headless=False per far vedere la finestra a Cloudflare e non farci bloccare
-        browser = p.chromium.launch(headless=False)
-        
-        context = browser.new_context(
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        )
-        page = context.new_page()
-        
-        Stealth().apply_stealth_sync(page)
-
+        browser, context, page = avvia_chrome(p)
         falliti = []
         # Coppa e campionato separati (scelta del proprietario): senza niente C e B (bat del lunedì),
         # con «--coppa» solo la coppa (aggiorna_coppa.bat, in settimana con l'Utilità di pianificazione),
