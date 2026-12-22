@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-22T17:26:09+00:00",
+ "aggiornato": "2026-12-22T21:44:09+00:00",
  "nome": "VICI Balanced Growth AMC",
  "indice": "VICIGROW Index",
  "isin_certificato": "CH1453363652",
@@ -16,22 +16,22 @@
  "data_esecuzione": "2026-10-28",
  "base": 1000.0,
  "base_periodo": 990.121576420776,
- "nav": 972.006542631204,
+ "nav": 972.1452151208987,
  "nav_prec": 972.0247659542036,
- "perf_totale": -2.7993457368795993,
- "perf_periodo": -1.8295767126959017,
- "perf_giorno": -0.0018747797008833444,
+ "perf_totale": -2.7854784879101313,
+ "perf_periodo": -1.8155711104550054,
+ "perf_giorno": 0.012391573848091753,
  "classi": {
-  "Azioni": 50.399482945961886,
-  "Obbligazioni": 39.46354517358544,
-  "Oro": 7.081061658674111,
-  "Liquidità": 3.055910221778554
+  "Azioni": 50.40655825434489,
+  "Obbligazioni": 39.45791586226829,
+  "Oro": 7.0800515745481825,
+  "Liquidità": 3.0554743088386496
  },
  "aree": {
-  "USA": 29.314711364954444,
-  "Europa": 33.25850242969914,
-  "Globale": 34.5421693310098,
-  "Emergenti": 2.8846168743366043
+  "USA": 29.31052974275806,
+  "Europa": 33.25375824203694,
+  "Globale": 34.55150661952155,
+  "Emergenti": 2.8842053956834586
  },
  "soglia_scostamento": 2.0,
  "certificato": {
@@ -64,7 +64,7 @@
   },
   "fonte": "Borsa Italiana",
   "url": "https://www.borsaitaliana.it/borsa/cw-e-certificates/dati-mercato.html?isin=CH1453363652&mic=SEDX&lang=it",
-  "ora": "2026-12-22T17:25:46+00:00",
+  "ora": "2026-12-22T21:43:46+00:00",
   "data": "2026-12-21"
  },
  "premio": {
@@ -72,8 +72,8 @@
   "prezzo_riferimento": 1005.68,
   "da_configurazione": false,
   "data_confronto": "2026-12-21",
-  "valore_implicito": 989.5985481347907,
-  "premio": -0.29189090265290263
+  "valore_implicito": 988.1891016685441,
+  "premio": -0.14967799847687147
  },
  "benchmark": {
   "nome": "Bilanciato 50/40/10",
@@ -109,84 +109,84 @@
  "rischio": {
   "dal": "2025-12-22",
   "giorni": 256,
-  "vol": 7.891385655250377,
-  "max_drawdown": -5.7304343523941315,
-  "var95": 0.6704868398754527,
-  "rend_1a": 6.313866453235284,
-  "peggior_giorno": -1.6017335126254042,
-  "miglior_giorno": 2.090427873399471,
+  "vol": 7.88748700333359,
+  "max_drawdown": -5.730768708331812,
+  "var95": 0.6705637046203068,
+  "rend_1a": 6.3319792484582305,
+  "peggior_giorno": -1.6017675695081366,
+  "miglior_giorno": 2.090589070922919,
   "posizioni": [
    {
     "nome": "iShares S&P 500 EUR Hedged",
     "vol": 14.58230857390097,
     "rend_1a": 4.81606324962911,
-    "contributo_rischio": 23.70774135466515
+    "contributo_rischio": 23.686929020769007
    },
    {
     "nome": "iShares EUR Floating Rate Bond Advanced",
     "vol": 1.08814769778919,
     "rend_1a": 2.5108709772527327,
-    "contributo_rischio": 0.05753634086668477
+    "contributo_rischio": 0.05846487577035817
    },
    {
     "nome": "PIMCO GIS Capital Securities EUR Hdg Acc",
     "vol": 2.9297409674913673,
     "rend_1a": -1.0409427411548378,
-    "contributo_rischio": 2.0705380416271115
+    "contributo_rischio": 2.069454419077174
    },
    {
     "nome": "T. Rowe Price Global Value Equity A EUR",
-    "vol": 13.709123800378373,
-    "rend_1a": 23.570801595563573,
-    "contributo_rischio": 13.553411145438817
+    "vol": 13.723996575717685,
+    "rend_1a": 23.74670309249678,
+    "contributo_rischio": 13.535403357436964
    },
    {
     "nome": "iShares Core EURO STOXX 50",
     "vol": 16.967942600557045,
     "rend_1a": 10.365295410155984,
-    "contributo_rischio": 14.963354937225468
+    "contributo_rischio": 14.968234442241691
    },
    {
     "nome": "Muzinich Enhancedyield Short-Term H EUR R Acc",
     "vol": 1.4201252600415981,
     "rend_1a": 0.12047002602550982,
-    "contributo_rischio": 0.9501580576374985
+    "contributo_rischio": 0.9485155274255866
    },
    {
     "nome": "WisdomTree Physical Gold",
     "vol": 26.69185385360277,
     "rend_1a": -11.268529120538762,
-    "contributo_rischio": 15.05470085045017
+    "contributo_rischio": 15.066167750569399
    },
    {
     "nome": "Schroder ISF EURO Corporate Bond A Acc",
     "vol": 4.264608994815071,
     "rend_1a": -2.4444781888732336,
-    "contributo_rischio": 1.949463186183206
+    "contributo_rischio": 1.9564070922560333
    },
    {
     "nome": "iShares Nasdaq 100 (Acc)",
     "vol": 21.66728331048642,
     "rend_1a": 18.791863463303592,
-    "contributo_rischio": 14.380006039701723
+    "contributo_rischio": 14.368698514746464
    },
    {
     "nome": "Amundi Euro Government Bond 3-5Y",
     "vol": 2.9491435279456253,
     "rend_1a": -0.02633700477756573,
-    "contributo_rischio": 0.9329719691710894
+    "contributo_rischio": 0.9323813889218855
    },
    {
     "nome": "Amundi MSCI Emerging Markets",
     "vol": 26.073558137315118,
     "rend_1a": 18.328264619123846,
-    "contributo_rischio": 7.508409347864983
+    "contributo_rischio": 7.503779976418194
    },
    {
     "nome": "iShares S&P 500 Health Care EUR Hdg",
     "vol": 17.551865314690144,
     "rend_1a": 13.669392497980116,
-    "contributo_rischio": 4.8717087291681
+    "contributo_rischio": 4.905563634367245
    }
   ],
   "correlazioni": {
@@ -209,7 +209,7 @@
      1.0,
      0.04,
      0.451,
-     0.632,
+     0.622,
      0.737,
      0.488,
      0.375,
@@ -223,7 +223,7 @@
      0.04,
      1.0,
      0.003,
-     0.01,
+     0.014,
      0.068,
      -0.024,
      0.004,
@@ -237,7 +237,7 @@
      0.451,
      0.003,
      1.0,
-     0.522,
+     0.516,
      0.581,
      0.904,
      0.302,
@@ -248,24 +248,24 @@
      0.265
     ],
     [
-     0.632,
-     0.01,
-     0.522,
+     0.622,
+     0.014,
+     0.516,
      1.0,
-     0.645,
-     0.541,
-     0.433,
-     0.324,
-     0.527,
-     0.319,
-     0.598,
-     0.098
+     0.642,
+     0.531,
+     0.432,
+     0.331,
+     0.52,
+     0.314,
+     0.59,
+     0.107
     ],
     [
      0.737,
      0.068,
      0.581,
-     0.645,
+     0.642,
      1.0,
      0.607,
      0.399,
@@ -279,7 +279,7 @@
      0.488,
      -0.024,
      0.904,
-     0.541,
+     0.531,
      0.607,
      1.0,
      0.353,
@@ -293,7 +293,7 @@
      0.375,
      0.004,
      0.302,
-     0.433,
+     0.432,
      0.399,
      0.353,
      1.0,
@@ -307,7 +307,7 @@
      0.309,
      -0.036,
      0.522,
-     0.324,
+     0.331,
      0.454,
      0.611,
      0.288,
@@ -321,7 +321,7 @@
      0.858,
      0.033,
      0.261,
-     0.527,
+     0.52,
      0.586,
      0.306,
      0.318,
@@ -335,7 +335,7 @@
      0.299,
      0.023,
      0.695,
-     0.319,
+     0.314,
      0.526,
      0.732,
      0.292,
@@ -349,7 +349,7 @@
      0.727,
      -0.026,
      0.395,
-     0.598,
+     0.59,
      0.675,
      0.445,
      0.435,
@@ -363,7 +363,7 @@
      0.138,
      0.029,
      0.265,
-     0.098,
+     0.107,
      0.212,
      0.254,
      0.052,
@@ -381,9 +381,9 @@
   {
    "id": "ribilanciamento",
    "etichetta": "Dal ribilanciamento del 2026-10-28",
-   "rend": -1.8295767126959117,
+   "rend": -1.8155711104550156,
    "classi": {
-    "Azioni": -1.5226142573365735,
+    "Azioni": -1.5086086550956774,
     "Obbligazioni": 0.24152934108529156,
     "Oro": -0.5484917964446298,
     "Liquidità": 0.0
@@ -391,7 +391,7 @@
    "aree": {
     "USA": -1.221623767572781,
     "Europa": 0.1500126142539587,
-    "Globale": -0.5898061551303346,
+    "Globale": -0.5758005528894385,
     "Emergenti": -0.16815940424675474
    },
    "posizioni": [
@@ -438,7 +438,7 @@
     {
      "nome": "T. Rowe Price Global Value Equity A EUR",
      "classe": "Azioni",
-     "contributo": -0.1610644257703072
+     "contributo": -0.1470588235294111
     },
     {
      "nome": "Amundi MSCI Emerging Markets",
@@ -465,9 +465,9 @@
   {
    "id": "acquisto",
    "etichetta": "Da acquisto (costo medio effettivo)",
-   "rend": -2.4571178415023502,
+   "rend": -2.443201768176025,
    "classi": {
-    "Azioni": -1.4924228417043628,
+    "Azioni": -1.4785067683780375,
     "Obbligazioni": -0.12257361828725265,
     "Oro": -0.842121381510735,
     "Liquidità": 0.0
@@ -475,7 +475,7 @@
    "aree": {
     "USA": -1.0490662042826686,
     "Europa": -0.17470433073763603,
-    "Globale": -0.9926657760468673,
+    "Globale": -0.9787497027205421,
     "Emergenti": -0.24068153043517856
    },
    "posizioni": [
@@ -497,7 +497,7 @@
     {
      "nome": "T. Rowe Price Global Value Equity A EUR",
      "classe": "Azioni",
-     "contributo": 0.008654562311274028
+     "contributo": 0.022570635637599312
     },
     {
      "nome": "Liquidità EUR",
@@ -549,9 +549,9 @@
   {
    "id": "inizio",
    "etichetta": "Dall'inizio (2026-09-02)",
-   "rend": -2.7993457368795975,
+   "rend": -2.785478487910119,
    "classi": {
-    "Azioni": -1.6144027398370235,
+    "Azioni": -1.600535490867545,
     "Obbligazioni": -0.32919763939831764,
     "Oro": -0.8557453576442563,
     "Liquidità": 0.0
@@ -559,7 +559,7 @@
    "aree": {
     "USA": -0.8221510635592866,
     "Europa": -0.45891113809800604,
-    "Globale": -1.011873315761146,
+    "Globale": -0.9980060667916675,
     "Emergenti": -0.5064102194611589
    },
    "posizioni": [
@@ -576,7 +576,7 @@
     {
      "nome": "T. Rowe Price Global Value Equity A EUR",
      "classe": "Azioni",
-     "contributo": 0.020000996300320886
+     "contributo": 0.033868245269799244
     },
     {
      "nome": "Liquidità EUR",
@@ -914,9 +914,9 @@
    "id": "2026-12",
    "etichetta": "2026-12",
    "mese": true,
-   "rend": 0.1349349059259747,
+   "rend": 0.14922077759432872,
    "classi": {
-    "Azioni": 0.0051874147854317765,
+    "Azioni": 0.019473286453785765,
     "Obbligazioni": 0.0768990197678881,
     "Oro": 0.05284847137265483,
     "Liquidità": 0.0
@@ -924,7 +924,7 @@
    "aree": {
     "USA": -0.010725554421070121,
     "Europa": 0.17103431779503045,
-    "Globale": 0.04945649568614342,
+    "Globale": 0.06374236735449744,
     "Emergenti": -0.07483035313412903
    },
    "posizioni": [
@@ -964,6 +964,11 @@
      "contributo": 0.009497703758407458
     },
     {
+     "nome": "T. Rowe Price Global Value Equity A EUR",
+     "classe": "Azioni",
+     "contributo": 2.1798510256437784e-07
+    },
+    {
      "nome": "Liquidità EUR",
      "classe": "Liquidità",
      "contributo": 0.0
@@ -972,11 +977,6 @@
      "nome": "PIMCO GIS Capital Securities EUR Hdg Acc",
      "classe": "Obbligazioni",
      "contributo": -1.4880725238088092e-07
-    },
-    {
-     "nome": "T. Rowe Price Global Value Equity A EUR",
-     "classe": "Azioni",
-     "contributo": -0.014285653683251444
     },
     {
      "nome": "iShares S&P 500 EUR Hedged",
@@ -996,7 +996,7 @@
    ]
   }
  ],
- "perf_acquisto": -2.457117841502343,
+ "perf_acquisto": -2.4432017681760287,
  "stress": {
   "dal": "2025-12-26",
   "settimane": 51,
@@ -1447,7 +1447,7 @@
   ]
  },
  "realizzato": {
-  "vol": 8.934835060196397,
+  "vol": 8.92277280224812,
   "max_drawdown": -5.845564782580414,
   "giorni": 79
  },
@@ -1467,7 +1467,7 @@
    },
    {
     "mese": "2026-12",
-    "rend": 0.13493490592597635
+    "rend": 0.14922077759433883
    }
   ],
   "benchmark": [
@@ -1512,8 +1512,8 @@
    "data": "2026-10-28",
    "fino_al": null,
    "base": 990.121576420776,
-   "fine": 972.006542631204,
-   "perf": -1.8295767126959017,
+   "fine": 972.1452151208987,
+   "perf": -1.8155711104550054,
    "posizioni": 13,
    "nota": "Da Composizione_10.26_bis.xlsx (aggiornamento del 23/10/2026): Emerging Markets 3%, Health Care 8%, T. Rowe 10%, MSCI China uscito; prezzi di carico = eseguiti reali del 28/10"
   }
@@ -1549,10 +1549,10 @@
    "storia": 264,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 14.376335899657743,
+   "peso_attuale": 14.374285174867987,
    "contributo": -0.8866901941013355,
    "contributo_acquisto": -0.7777039849322921,
-   "scostamento": -0.6236641003422569,
+   "scostamento": -0.6257148251320128,
    "oltre_soglia": false
   },
   {
@@ -1583,10 +1583,10 @@
    "storia": 264,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 9.19337515851762,
+   "peso_attuale": 9.192063761617137,
    "contributo": 0.025175307506609484,
    "contributo_acquisto": 0.04549376664261882,
-   "scostamento": 0.19337515851762,
+   "scostamento": 0.19206376161713656,
    "oltre_soglia": false
   },
   {
@@ -1617,10 +1617,10 @@
    "storia": 259,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 9.258628844737007,
+   "peso_attuale": 9.257308139668373,
    "contributo": 0.08923512747875392,
    "contributo_acquisto": -0.1139974765941519,
-   "scostamento": 0.2586288447370073,
+   "scostamento": 0.25730813966837296,
    "oltre_soglia": false
   },
   {
@@ -1635,26 +1635,26 @@
    "peso_obiettivo": 10.0,
    "prezzo_carico": 28.56,
    "quote": 3.466812242369664,
-   "prezzo": 28.1,
+   "prezzo": 28.14,
    "prezzo_prec": 27.700000762939453,
    "data_acquisto": "2026-09-02",
    "prezzo_carico_originale": 28.02,
    "costo_medio": 28.07512355070765,
-   "var_acquisto": 0.08860673132005115,
-   "var_giorno": 1.4440405272324597,
-   "data_prezzo": "2026-12-21",
-   "var_carico": -1.6106442577030755,
-   "valore": 97.41742401058757,
+   "var_acquisto": 0.23108161634683988,
+   "var_giorno": 1.5884448553851183,
+   "data_prezzo": "2026-12-22",
+   "var_carico": -1.4705882352941124,
+   "valore": 97.55609650028235,
    "simbolo": "0P00018QAE.F",
    "fonte": "Yahoo Finance + Financial Times",
-   "aggiornato": "2026-12-21T20:00:00+00:00",
+   "aggiornato": "2026-12-22T20:00:00+00:00",
    "storia": 259,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 10.022301264236388,
-   "contributo": -0.1610644257703072,
-   "contributo_acquisto": 0.008654562311274028,
-   "scostamento": 0.022301264236388008,
+   "peso_attuale": 10.035136210401447,
+   "contributo": -0.1470588235294111,
+   "contributo_acquisto": 0.022570635637599312,
+   "scostamento": 0.03513621040144699,
    "oltre_soglia": false
   },
   {
@@ -1685,10 +1685,10 @@
    "storia": 263,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 8.177853442434452,
+   "peso_attuale": 8.176686905501922,
    "contributo": 0.02823334025326948,
    "contributo_acquisto": -0.2113296692977897,
-   "scostamento": 0.17785344243445245,
+   "scostamento": 0.17668690550192245,
    "oltre_soglia": false
   },
   {
@@ -1719,10 +1719,10 @@
    "storia": 251,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 8.180177563362301,
+   "peso_attuale": 8.179010694903543,
    "contributo": 0.030514939605848408,
    "contributo_acquisto": -0.045201480253254454,
-   "scostamento": 0.18017756336230129,
+   "scostamento": 0.1790106949035426,
    "oltre_soglia": false
   },
   {
@@ -1753,10 +1753,10 @@
    "storia": 264,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 7.081061658674111,
+   "peso_attuale": 7.0800515745481825,
    "contributo": -0.5484917964446298,
    "contributo_acquisto": -0.842121381510735,
-   "scostamento": -0.41893834132588914,
+   "scostamento": -0.41994842545181754,
    "oltre_soglia": false
   },
   {
@@ -1787,10 +1787,10 @@
    "storia": 265,
    "storico_da": "iShares Core EUR Corp Bond",
    "mancante": false,
-   "peso_attuale": 7.6678001292036155,
+   "peso_attuale": 7.666706349264303,
    "contributo": 0.02751184366363939,
    "contributo_acquisto": -0.03937974399233464,
-   "scostamento": 0.16780012920361553,
+   "scostamento": 0.16670634926430328,
    "oltre_soglia": false
   },
   {
@@ -1821,10 +1821,10 @@
    "storia": 259,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 6.854498372012678,
+   "peso_attuale": 6.8535206062014895,
    "contributo": -0.27090993397378543,
    "contributo_acquisto": -0.4528123238110122,
-   "scostamento": -0.1455016279873229,
+   "scostamento": -0.14647939379851138,
    "oltre_soglia": false
   },
   {
@@ -1855,10 +1855,10 @@
    "storia": 264,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 5.163563477764897,
+   "peso_attuale": 5.162826916814927,
    "contributo": 0.06909212283044035,
    "contributo_acquisto": 0.030511315909869507,
-   "scostamento": 0.16356347776489688,
+   "scostamento": 0.162826916814927,
    "oltre_soglia": false
   },
   {
@@ -1889,10 +1889,10 @@
    "storia": 266,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 2.8846168743366043,
+   "peso_attuale": 2.8842053956834586,
    "contributo": -0.16815940424675474,
    "contributo_acquisto": -0.24068153043517856,
-   "scostamento": -0.1153831256633957,
+   "scostamento": -0.11579460431654143,
    "oltre_soglia": false
   },
   {
@@ -1923,10 +1923,10 @@
    "storia": 266,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 8.083877093284023,
+   "peso_attuale": 8.082723961688583,
    "contributo": -0.06402363949766018,
    "contributo_acquisto": 0.18145010446063578,
-   "scostamento": 0.08387709328402337,
+   "scostamento": 0.08272396168858265,
    "oltre_soglia": false
   },
   {
@@ -1957,10 +1957,10 @@
    "storia": 0,
    "storico_da": null,
    "mancante": false,
-   "peso_attuale": 3.055910221778554,
+   "peso_attuale": 3.0554743088386496,
    "contributo": 0.0,
    "contributo_acquisto": 0.0,
-   "scostamento": 0.05591022177855409,
+   "scostamento": 0.055474308838649566,
    "oltre_soglia": false
   }
  ]
